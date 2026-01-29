@@ -1,0 +1,39 @@
+{
+  "name": "portfolio-michael",
+  "version": "1.0.0",
+  "description": "Trang web portfolio cá nhân của Michael",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon --exec babel-node src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "my-portfolio",
+    "view-engine",
+    "expressjs"
+  ],
+  "author": "Michael Ngo",
+  "license": "ISC",
+  "dependencies": {
+    "@sequelize/postgres": "^7.0.0-alpha.47",
+    "bootstrap": "^5.3.8",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "pg": "^8.17.2",
+    "pg-hstore": "^2.3.4"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.28.6",
+    "@babel/node": "^7.28.6",
+    "@babel/preset-env": "^7.28.6",
+    "@types/node": "^25.0.9",
+    "sass": "^1.97.3",
+    "sequelize": "^6.37.7",
+    "sequelize-cli": "^6.6.5"
+  }
+}
