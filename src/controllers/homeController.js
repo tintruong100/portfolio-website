@@ -5,6 +5,17 @@ let getHomePage = (req, res) => {
     return res.render("index.ejs");
 }
 
+let getResumePage = (req, res) => {
+    return res.render("resume.ejs");
+}
+
+let getProjectsPage = (req, res) => {
+    return res.render("projects.ejs");
+}
+
+let getContactPage = (req, res) => {
+    return res.render("contact.ejs");
+}
 // let getHomePage = async (req, res) => {
 //     try {
 //         let data = await db.User.findAll();
@@ -63,6 +74,9 @@ let getHomePage = (req, res) => {
 
 export default {
     getHomePage: getHomePage,
+    getResumePage: getResumePage,
+    getProjectsPage: getProjectsPage,
+    getContactPage: getContactPage,
     // getAboutPage: getAboutPage,
     // getCRUD: getCRUD,
     // postCRUD: postCRUD,
